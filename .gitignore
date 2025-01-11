@@ -1,0 +1,4 @@
+node_modules
+#.env does not have to be gitignored, because this uses sqlite
+#.env
+prisma/dev.db

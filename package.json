@@ -1,0 +1,17 @@
+{
+  "name": "prisma-playground",
+  "version": "1.0.0",
+  "scripts": {
+    "play": "ts-node index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "prisma": "^6.2.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.2.1",
+    "execa": "^9.5.2"
+  }
+}
